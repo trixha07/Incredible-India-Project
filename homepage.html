@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Incredible India</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: url('background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+        }
+        .navbar {
+            background-color: rgba(255, 102, 0, 0.9);
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+            font-weight: bold;
+        }
+        .hero {
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.6), rgba(255, 102, 0, 0.8));
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .section {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(to bottom, #ff9900, #ff6600);
+            border-radius: 10px;
+            margin: 20px;
+        }
+        .card img {
+            transition: transform 0.3s ease-in-out;
+            border-radius: 10px;
+        }
+        .card:hover img {
+            transform: scale(1.1);
+        }
+        .btn-custom {
+            background-color: #ff6600;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+        .btn-custom:hover {
+            background-color: #e65c00;
+            color: white;
+        }
+        footer {
+            background: linear-gradient(to right, #333, #222);
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
+   
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">Incredible India</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="./homepage.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./indculture.html">Culture</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./landmarks.html">Landmarks</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./inddishes.html">Cuisine</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./regform.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="hero">
+        <h1>Welcome to <strong>Incredible India</strong></h1>
+        <p>Explore the land of diversity, traditions, and breathtaking beauty.</p>
+        <a href="#about" class="btn btn-custom">Discover More</a>
+    </div>
+
+    
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About India</h2>
+            <p>India is a land of incredible diversity, history, and culture. Known for its ancient civilizations, mesmerizing landscapes, and spiritual heritage, India is a country that captivates everyone who visits.</p>
+            <p>From the grandeur of Rajasthan’s palaces to the serene backwaters of Kerala, from the mighty Himalayas to the vibrant festivals celebrated throughout the year, India offers an experience like no other.</p>
+            <img src="./map india.jpg" class="img-fluid mt-3 rounded" alt="India Map" style="height: 300px; width: 500px;">
+        </div>
+    </section>
+
+    
+    <section id="landmarks" class="section bg-dark">
+        <div class="container">
+            <h2>Famous Landmarks</h2>
+            <p>India is home to some of the world’s most iconic landmarks, showcasing its rich architectural heritage.</p>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card">
+                        <img src="./tajmahal.jpg" class="card-img-top" alt="Taj Mahal" style="height: 300px;">
+                        <div class="card-body">
+                            <h5 class="card-title">The Taj Mahal-The symbol of Eternal Love</h5>
+                            <p>The Taj Mahal, a symbol of love, is one of the Seven Wonders of the World, attracting millions of visitors every year.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <img src="./kutubminar.jpg" class="card-img-top" alt="Qutub Minar" style="height: 300px;">
+                        <div class="card-body">
+                            <h5 class="card-title">The Qutub Minar-An architectural marvel in Delhi</h5>
+                            <p>The Qutub Minar, a UNESCO World Heritage Site, is an architectural marvel from the Delhi Sultanate era.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="culture" class="section">
+        <div class="container">
+            <h2>Indian Culture</h2>
+            <p>India's cultural heritage is a blend of traditions, languages, and religions. Festivals, music, and classical dances define the vibrant culture of the nation.</p>
+            <img src="./indclassicaldance.jpg" class="img-fluid mt-3 rounded" alt="Indian Classical Dance" style="height: 300px; width: 500px;">
+        </div>
+    </section>
+
+    <section id="cuisine" class="section bg-dark">
+        <div class="container">
+            <h2>Delicious Indian Cuisine</h2>
+            <p>From the fiery curries of the south to the hearty bread of the north, India’s cuisine is as diverse as its culture.</p>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card">
+                        <img src="./biryani.jpg" class="card-img-top" alt="Taj Mahal" style="height: 300px;">
+                        <div class="card-body">
+                            <h5 class="card-title">Declicious Hyderabadi Biryani</h5>
+                            <p>Hyderabadi biryani, a beloved dish from Hyderabad, India, boasts a rich history, unique flavors, and a special cooking technique called "dum pukht". It's believed to have originated in the royal kitchens of the Nizams and is a fusion of Hyderabadi and Mughlai cuisines.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <img src="./indstreetfood.jpg" class="card-img-top" alt="Qutub Minar" style="height: 300px;">
+                        <div class="card-body">
+                            <h5 class="card-title">Colourful and Flavorful Indian Street Food</h5>
+                            <p>Qutub Minar is the tallest building in the world that reaches a height of 72.5 meters. It is made of bricks. There are a total of 379 steps that reach the top of the minaret. The diameter of the base ( 14.32 meters) is seven times that of the top (2.75 meters).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>Contact us at info@incredibleindia.com</p>
+        <p>&copy; 2025 Incredible India | A tribute to the beauty of India</p>
+        <p>Follow us on <a href="#">Facebook</a> | <a href="#">Twitter</a></p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
